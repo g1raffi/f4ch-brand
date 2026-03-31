@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future for Switzerland - Product Pages</title>
+    
+    <!-- Importing Google Fonts to match the PDF exactly -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        /* Global Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Section Spacing */
+        .product-wrapper {
+            border-bottom: 1px solid #333333; /* Connecting the products */
+            padding-bottom: 80px;
+            page-break-inside: avoid;
+        }
+
+        /* Product Header Styling (Matching H1, H2 from PDF) */
+        .product-header {
+            margin-top: 60px;
+            margin-bottom: 40px;
+        }
+
+        .p-title {
+            font-family: 'Nunito', sans-serif;
+            font-size: 32px; /* Slightly larger than standard for section headings */
+            font-weight: 900; /* Black */
+            color: #333333;
+            margin-bottom: 10px;
+        }
+
+        .p-subtitle {
+            font-family: 'Nunito', sans-serif;
+            font-size: 24px; /* Matching H2 style for category */
+            font-weight: 900; /* Black */
+            color: #ff0000; /* Accent Color for the Category */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .p-description {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-top: 5px;
+            max-width: 700px;
+        }
+
+        .p-description b {
+            color: #ff0000;
+        }
+
+        /* --- The Requested Styleguide Replication per Product --- */
+        .product-styleguide-box {
+            background-color: #f9f9f9;
+            border-left: 5px solid #ff0000; /* Accent color border */
+            padding: 40px;
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Split into Color and Typography columns */
+            gap: 50px;
+        }
+
+        .product-header-cyber {
+            margin-top: 60px;
+            margin-bottom: 40px;
+        }
+
+        .p-title-cyber {
+            font-family: 'Nunito', sans-serif;
+            font-size: 32px; /* Slightly larger than standard for section headings */
+            font-weight: 900; /* Black */
+            color: #333333;
+            margin-bottom: 10px;
+        }
+
+        .p-subtitle-cyber {
+            font-family: 'Nunito', sans-serif;
+            font-size: 24px; /* Matching H2 style for category */
+            font-weight: 900; /* Black */
+            color: #28C057; /* Accent Color for the Category */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cyber b {
+            color: #28C057;
+        }
+
+        .product-styleguide-box-cyber {
+            background-color: #f9f9f9;
+            border-left: 5px solid #28C057; /* Accent color border */
+            padding: 40px;
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Split into Color and Typography columns */
+            gap: 50px;
+        }
+
+        .product-header-smartlearn {
+            margin-top: 60px;
+            margin-bottom: 40px;
+        }
+
+        .p-title-smartlearn {
+            font-family: 'Nunito', sans-serif;
+            font-size: 32px; /* Slightly larger than standard for section headings */
+            font-weight: 900; /* Black */
+            color: #333333;
+            margin-bottom: 10px;
+        }
+
+        .p-subtitle-smartlearn {
+            font-family: 'Nunito', sans-serif;
+            font-size: 24px; /* Matching H2 style for category */
+            font-weight: 900; /* Black */
+            color: #3490ff; /* Accent Color for the Category */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .smartlearn b {
+            color: #3490ff;
+        }
+
+        .product-styleguide-box-smartlearn {
+            background-color: #f9f9f9;
+            border-left: 5px solid #3490ff; /* Accent color border */
+            padding: 40px;
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Split into Color and Typography columns */
+            gap: 50px;
+        }
+
+        .product-header-daenksymposium {
+            margin-top: 60px;
+            margin-bottom: 40px;
+        }
+
+        .p-title-daenksymposium {
+            font-family: 'Nunito', sans-serif;
+            font-size: 32px; /* Slightly larger than standard for section headings */
+            font-weight: 900; /* Black */
+            color: #333333;
+            margin-bottom: 10px;
+        }
+
+        .p-subtitle-daenksymposium {
+            font-family: 'Nunito', sans-serif;
+            font-size: 24px; /* Matching H2 style for category */
+            font-weight: 900; /* Black */
+            color: #5e8cf6; /* Accent Color for the Category */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .daenksymposium b {
+            color:#5e8cf6;
+        }
+
+        .product-styleguide-box-daenksymposium {
+            background-color: #f9f9f9;
+            border-left: 5px solid #5e8cf6; /* Accent color border */
+            padding: 40px;
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Split into Color and Typography columns */
+            gap: 50px;
+        }
+
+        .sg-section-title {
+            font-family: 'Nunito', sans-serif;
+            font-size: 18px; /* Matching H2 from PDF */
+            font-weight: 900;
+            color: #333333;
+            text-transform: uppercase;
+            border-bottom: 2px solid #333333;
+            display: inline-block;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        /* Color Palette Replication */
+        .color-list {
+            list-style: none;
+        }
+        
+        .color-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            background: #fff;
+            padding: 10px 15px;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .color-swatch {
+            width: 30px;
+            height: 30px;
+            margin-right: 15px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            color: white;
+        }
+
+        .color-info strong {
+            font-family: 'Nunito', sans-serif;
+            display: block;
+            font-size: 16px; /* H3 style */
+            margin-bottom: 4px;
+            color: #000;
+        }
+        
+        .color-info span {
+            font-size: 12px;
+            color: #666;
+        }
+
+        /* Typography Replication */
+        .typography-preview {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .ty-row {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        .label {
+            font-family: 'Poppins', sans-serif;
+            font-size: 10px;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 5px;
+        }
+
+        .h1-style { font-family: 'Nunito', sans-serif; font-size: 24px; font-weight: 900; }
+        .h2-style { font-family: 'Nunito', sans-serif; font-size: 18px; font-weight: 900; }
+        .h3-style { font-family: 'Nunito', sans-serif; font-size: 16px; font-weight: 900; }
+        
+        .p-style { 
+            font-family: 'Poppins', sans-serif; 
+            font-size: 14px; 
+            font-weight: 300; /* Light */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- ==========================================
+             PRODUCT 1: future4CH
+        ========================================== -->
+        
+        <section class="product-wrapper">
+            
+            <div class="product-header">
+                <h2 class="p-title">Future4CH</h2>
+                <h3 class="p-subtitle">Weil Bildung die Zukunft ist</h3>
+                <br>
+                <h4>Beschreibung</h4>
+                <p class="p-description">
+                    <b>Future4CH</b> ist ein non-profit Netzwerk, das sich zum Ziel gesetzt hat, Chancen und Möglichkeiten neuer Technologien und Innovationen in praxisbasierte Anwendungen über alle Branchen hinweg gemeinsam zu implementieren.
+                    <br>
+                    Dabei zählt es auf die langjährige Erfahrung unserer Mitglieder aus Wirtschaft, Informatik, Berufsbildung, Gymnasien, Hochschulen und Behörden.
+                    <br><br>
+                    Future4CH ist eine Initiative des Vereins für digitale Integration und Transformation (vdit.ch).
+                </p>
+            </div>
+
+            <p class="p-description">
+                <b>Vision</b>
+                <br>
+                LOREM IPSUM
+                <br><br>
+                <b>Mission</b>
+                <br>
+                LOREM IPSUM
+            </p>
+
+
+            <!-- START OF REPLICATED STYLE GUIDE SECTION FOR THIS PRODUCT -->
+            <div class="product-styleguide-box">
+                
+                <!-- Color Section -->
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Color Palette</h4>
+                    <ul class="color-list">
+                        <li>
+                            <div class="color-swatch" style="background-color: #ff0000;">RGB</div>
+                            <div class="color-info">
+                                <strong>Logo, Akzentfarbe, Verlinkungen</strong>
+                                <span>#ff0000</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #333333;">RGB</div>
+                            <div class="color-info">
+                                <strong>Schriftfarbe, Titel, Paragraph</strong>
+                                <span>#333333</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #ffffff; border: 1px solid #ccc;">RGB</div>
+                            <div class="color-info">
+                                <strong>Hintergrund, Weiss</strong>
+                                <span>#ffffff</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Typography Section -->
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Font & Typografie</h4>
+                    
+                    <div class="typography-preview">
+                        
+                        <div class="ty-row">
+                            <div class="label">H1 – Nunito, 24px, Black</div>
+                            <div class="h1-style">future4CH Strategic Vision</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H2 – Nunito, 18px, Black</div>
+                            <div class="h2-style">Scalable Infrastructure</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H3 – Nunito, 16px, Black</div>
+                            <div class="h3-style">Timeless Design Principles</div>
+                        </div>
+
+                        <div class="ty-row" style="background-color: #f9f9f9;">
+                            <div class="label">p – Poppins, 14px, Light</div>
+                            <div class="p-style">
+                                "This is how standard text appears within the future4CH context. Clean, readable, and visually appealing."
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- END OF STYLE GUIDE SECTION -->
+
+        </section>
+
+
+        <!-- ==========================================
+             PRODUCT 2: Cyber4CH
+        ========================================== -->
+
+        <section class="product-wrapper">
+            
+            <div class="product-header">
+                <h2 class="p-title-cyber">Cyber4CH</h2>
+                <h3 class="p-subtitle-cyber">- die Zukunft sichern</h3>
+                <p>
+                    LOREM IPSUM
+                </p>
+            </div>
+
+            <p class="p-description, cyber">
+                <b>Vision</b>
+                <br>
+                Unsere Vision ist es, die Schweiz zu einem Vorreiter in der Ausbildung von Cyber-Sicherheits-Talenten zu machen. Wir sehen eine Zukunft, in der die digitale Infrastruktur unseres Landes widerstandsfähig, sicher und innovativ ist. Potentielle Talente werden gefördert, um die Herausforderungen der digitalen Welt anzunehmen. Gemeinsam gestalten wir eine sichere digitale Zukunft für die Schweiz.
+                <br><br>
+                <b>Mission</b>
+                <br>
+                Unsere Mission ist es einen wesentlichen Beitrag an den digitalen Marktplatz Schweiz zu leisten. Durch ein durchdringendes Ausbildungskonzept schaffen wir die Grundlage um angehende Talente zu finden und umfassend auszubilden. Für die Schweiz sind wir die kontinuierliche Talent-schmiede von hochqualifizierten und praxisnahen Cyberfach-kräften. Wir setzen uns als Ziel, unter den Quereinsteiger:Innen verborgene Cyber-Talente zu entdecken und auf der gesamten Lernreise zu begleiten. Dabei ist uns eine nachhaltige, sinnhafte Anstellung in einer Cyber-Zielfunktion wichtig.
+            </p>
+
+            <!-- START OF REPLICATED STYLE GUIDE SECTION FOR THIS PRODUCT -->
+            <div class="product-styleguide-box-cyber">
+                
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Color Palette</h4>
+                    <ul class="color-list">
+                        <li>
+                            <div class="color-swatch" style="background-color: #28C057;">RGB</div>
+                            <div class="color-info">
+                                <strong>Logo, Akzentfarbe, Verlinkungen</strong>
+                                <span>#ff0000</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #333333;">RGB</div>
+                            <div class="color-info">
+                                <strong>Schriftfarbe, Titel, Paragraph</strong>
+                                <span>#333333</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #ffffff; border: 1px solid #ccc;">RGB</div>
+                            <div class="color-info">
+                                <strong>Hintergrund, Weiss</strong>
+                                <span>#ffffff</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Font & Typografie</h4>
+                    
+                    <div class="typography-preview">
+                        
+                        <div class="ty-row">
+                            <div class="label">H1 – Nunito, 24px, Black</div>
+                            <div class="h1-style">Synergies Integration Hub</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H2 – Nunito, 18px, Black</div>
+                            <div class="h2-style">Scalable Infrastructure</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H3 – Nunito, 16px, Black</div>
+                            <div class="h3-style">Timeless Design Principles</div>
+                        </div>
+
+                        <div class="ty-row" style="background-color: #f9f9f9;">
+                            <div class="label">p – Poppins, 14px, Light</div>
+                            <div class="p-style">
+                                "Standard text context for the Synergies product line. Maintaining clarity and professional appearance."
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- END OF STYLE GUIDE SECTION -->
+
+        </section>
+
+
+        <!-- ==========================================
+             PRODUCT 3: Smartlearn
+        ========================================== -->
+
+        <section class="product-wrapper">
+            
+            <div class="product-header-smartlearn">
+                <h2 class="p-title-smartlearn">Smartlearn</h2>
+                <h3 class="p-subtitle-smartlearn">- die Zukunft bilden</h3>
+                <p class="p-description, smartlearn"><b>smartlearn</b> ist unsere Lösung für den digitalen, handlungsorientierten Unterricht und Bring-Your-Own-Device (BYOD). Ursprünglich ausgelegt, um praktische Informatik-Prüfungen zu ermöglichen, erlaubt <b>smartlearn</b> heute im Nu sichere, softwaregestützte Prüfungen sowie Lernumgebungen für alle Berufe.</p>
+            </div>
+
+            <p class="p-description, smartlearn">
+                <b>Vision</b>
+                <br>
+                LOREM IPSUM
+                <br><br>
+                <b>Mission</b>
+                <br>
+                LOREM IPSUM
+            </p>
+
+            <!-- START OF REPLICATED STYLE GUIDE SECTION FOR THIS PRODUCT -->
+            <div class="product-styleguide-box-smartlearn">
+                
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Color Palette</h4>
+                    <ul class="color-list">
+                        <li>
+                            <div class="color-swatch" style="background-color: #3490ff;">RGB</div>
+                            <div class="color-info">
+                                <strong>Logo, Akzentfarbe, Verlinkungen</strong>
+                                <span>#ff0000</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #333333;">RGB</div>
+                            <div class="color-info">
+                                <strong>Schriftfarbe, Titel, Paragraph</strong>
+                                <span>#333333</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #ffffff; border: 1px solid #ccc;">RGB</div>
+                            <div class="color-info">
+                                <strong>Hintergrund, Weiss;</strong>
+                                <span>#ffffff</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Font & Typografie</h4>
+                    
+                    <div class="typography-preview">
+                        
+                        <div class="ty-row">
+                            <div class="label">H1 – Nunito, 24px, Black</div>
+                            <div class="h1-style">Future Insights Report 2026</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H2 – Nunito, 18px, Black</div>
+                            <div class="h2-style">Market Analysis Overview</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H3 – Nunito, 16px, Black</div>
+                            <div class="h3-style">Trend Forecasting Models</div>
+                        </div>
+
+                        <div class="ty-row" style="background-color: #f9f9f9;">
+                            <div class="label">p – Poppins, 14px, Light</div>
+                            <div class="p-style">
+                                "Data presented with clarity using the standard paragraph style. Ensuring that information is digestible and visually appealing."
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- END OF STYLE GUIDE SECTION -->
+
+        </section>
+
+
+        
+
+
+        <!-- ==========================================
+             PRODUCT 3: Dänk!Symposium
+        ========================================== -->
+
+        <section class="product-wrapper">
+            
+            <div class="product-header-daenksymposium">
+                <h2 class="p-title-daenksymposium">Dänk!Symposium</h2>
+                <h3 class="p-subtitle-daenksymposium">- die Zukunft diskutieren.</h3>
+                <p class="p-description, daenksymposium">
+                    Das <b>Dänk!Symposium</b> bringt Expert:innen aus Praxis, Wissenschaft, Wirtschaft und Informatik zusammen, um gemeinsam praktische Lösungen und Strategien zu aktuellen Challenges  zu diskutieren und anzupacken.
+                </p>
+            </div>
+
+            <p class="p-description, daenksymposium">
+                <b>Vision</b>
+                <br>
+                LOREM IPSUM
+                <br><br>
+                <b>Mission</b>
+                <br>
+                LOREM IPSUM
+            </p>
+
+            <!-- START OF REPLICATED STYLE GUIDE SECTION FOR THIS PRODUCT -->
+            <div class="product-styleguide-box-daenksymposium">
+                
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Color Palette</h4>
+                    <ul class="color-list">
+                        <li>
+                            <div class="color-swatch" style="background-color: #5e8cf6;">RGB</div>
+                            <div class="color-info">
+                                <strong>Logo, Akzentfarbe, Verlinkungen</strong>
+                                <span>#ff0000</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #333333;">RGB</div>
+                            <div class="color-info">
+                                <strong>Schriftfarbe, Titel, Paragraph</strong>
+                                <span>#333333</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="color-swatch" style="background-color: #ffffff; border: 1px solid #ccc;">RGB</div>
+                            <div class="color-info">
+                                <strong>Hintergrund, Weiss</strong>
+                                <span>#ffffff</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sg-content">
+                    <h4 class="sg-section-title">Font & Typografie</h4>
+                    
+                    <div class="typography-preview">
+                        
+                        <div class="ty-row">
+                            <div class="label">H1 – Nunito, 24px, Black</div>
+                            <div class="h1-style">Future Insights Report 2026</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H2 – Nunito, 18px, Black</div>
+                            <div class="h2-style">Market Analysis Overview</div>
+                        </div>
+
+                        <div class="ty-row">
+                            <div class="label">H3 – Nunito, 16px, Black</div>
+                            <div class="h3-style">Trend Forecasting Models</div>
+                        </div>
+
+                        <div class="ty-row" style="background-color: #f9f9f9;">
+                            <div class="label">p – Poppins, 14px, Light</div>
+                            <div class="p-style">
+                                "Data presented with clarity using the standard paragraph style. Ensuring that information is digestible and visually appealing."
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- END OF STYLE GUIDE SECTION -->
+
+        </section>
+
+    </div>
+
+</body>
+</html>
